@@ -298,7 +298,7 @@ def generate_cyber_reflection(api_key: str, edu: str, length: int, keywords_info
 """
 
     response = client.models.generate_content(
-        model="gemini-2.5-flash",
+        model="gemini-3.5-flash-lite",
         contents=prompt,
         config=types.GenerateContentConfig(
             temperature=0.75,
